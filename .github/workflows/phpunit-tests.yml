@@ -33,7 +33,7 @@ jobs:
   #
   test-php:
     name: PHP ${{ matrix.php }}
-    uses: WordPress/wordpress-develop/.github/workflows/reusable-phpunit-tests-v1.yml@trunk
+    uses: adimoldovan/wordpress-develop/.github/workflows/reusable-phpunit-tests-v1.yml@add/phpunit-v1-build-diff-check
     permissions:
       contents: read
     secrets: inherit
