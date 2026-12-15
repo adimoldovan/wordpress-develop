@@ -334,7 +334,6 @@ function wp_version_check( $extra_stats = array(), $force_check = false ) {
 		 *
 		 * @since 3.9.0
 		 */
-		do_action( 'wp_maybe_auto_update' );
 	}
 }
 
